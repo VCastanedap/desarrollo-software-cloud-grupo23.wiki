@@ -1,4 +1,3 @@
-Welcome to the Desarrollo-Nube wiki!
 
 ## Integrantes:
 
