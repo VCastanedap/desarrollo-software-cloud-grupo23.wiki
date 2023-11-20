@@ -20,3 +20,17 @@ https://github.com/VCastanedap/desarrollo-software-cloud-grupo23/assets/12422147
 
 
 
+## Entrega 4:
+### Sustentación
+[Video primer escenario de prueba](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/EY8szuBg-YxLl3Rmrni_zXUB2KUGseVaNW3oGrj2Bxo4QA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=YEPMW9)
+
+[Video segundo escenario de prueba](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/Ee5ovE5ppzlCpVp83OC_JLQBxPM6LTHGj52LORORkA4T1A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=vW0e8t)
+
+### Diagramas
+[Diagrama de componentes](https://uniandes-my.sharepoint.com/:i:/g/personal/v_castanedap_uniandes_edu_co/EfALO6jBhN5EgdpvzZk3i8EByOEkfEkN7FnQtDDSCSq7RQ?e=swbeHB)
+
+[Diagrama cloud](https://uniandes-my.sharepoint.com/:i:/g/personal/v_castanedap_uniandes_edu_co/EWi_5tBY_AVIhjp4L4ewxswB358rU7Oirm27c1DvV7FWRQ?e=1dkzm5)
+
+
+
+
