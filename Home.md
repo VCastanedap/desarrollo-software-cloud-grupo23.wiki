@@ -4,20 +4,22 @@
 Victor Castañeda
 v.castanedap@uniandes.edu.co
 
-Richar Melo
-r.melos@uniandes.edu.co
-
-Juan Pablo Hidalgo
-jp.hidalgo@uniandes.edu.co
-
 Edwin David Tijaro Santos
 e.tijaro@uniandes.edu.co
 
+## Entrega 1 y 2:
+Estas entregas se encuentran inmersas dentro de la entrega 3, según acuerdo con Jesse Padilla
 
+## Entrega 3:
+### Sustentación
+[Evidencia sin implementar ELB](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/Ef5Tv3TY3A5Fh-6dB_mm5gwBqxKhG4DNt7Ve7Ja6KCvP2A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=lgMBFf)
 
-Link video : 
-https://github.com/VCastanedap/desarrollo-software-cloud-grupo23/assets/124221474/2e7b9636-3932-485a-8603-e9c7d8f2da75
+[Evidencia con ELB primer Escenario de pruebas](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/Edp2OycEg2xDqxGZVIOSYuoBYY4iJy3FGVU1D3BesDjVFQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=JcxRQX)
 
+[Evidencia con ELB segundo Escnario de pruebas](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/EWR3WQ-1H4dOmFzWvioO6DQB3DbrvKz23XGztjZeK_Im3w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=kc0Kba)
+
+### Diagrama
+[Diagrama de componentes](https://uniandes-my.sharepoint.com/:i:/g/personal/v_castanedap_uniandes_edu_co/EUJM4PHvxm5NoXTb-jd0KGwBKrlYITszSQfGV_gA92UOlA?e=QxpftU)
 
 
 ## Entrega 4:
