@@ -11,7 +11,7 @@ e.tijaro@uniandes.edu.co
 Estas entregas se encuentran inmersas dentro de la entrega 3, según acuerdo con Jesse Padilla
 
 
-[Evidencia funcionamiento de los endpoints](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/Eb8WOHPoSk1ImoHO41KZV4kB1Zj-SaPDiKU4yl4jN6pBlA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=pmJhHf)
+[Evidencia funcionamiento de los endpoints desde Postman](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/Eb8WOHPoSk1ImoHO41KZV4kB1Zj-SaPDiKU4yl4jN6pBlA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=pmJhHf)
 
 ## Entrega 3:
 ### Sustentación
