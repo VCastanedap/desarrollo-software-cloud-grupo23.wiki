@@ -33,6 +33,7 @@ Estas entregas se encuentran inmersas dentro de la entrega 3, según acuerdo con
 
 [Diagrama cloud](https://uniandes-my.sharepoint.com/:i:/g/personal/v_castanedap_uniandes_edu_co/EWi_5tBY_AVIhjp4L4ewxswB358rU7Oirm27c1DvV7FWRQ?e=1dkzm5)
 
-
+### Documentación
+[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/v_castanedap_uniandes_edu_co/EVjk44XZtmRFiuQTbHGQKtcBZBXQ8exXyVbVUXF2dxq3ng?e=urfVCv)
 
 
